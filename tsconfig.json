@@ -5,6 +5,9 @@
   "references": [
     {
       "path": "./apps/investor-app"
+    },
+    {
+      "path": "./apps/admin-panel"
     }
   ]
 }
